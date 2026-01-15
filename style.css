@@ -15,7 +15,6 @@ a {
 html {
   scroll-behavior: smooth;
   scrollbar-width: thin;
-  scrollbar-color: transparent transparent;
 }
 
 body {
@@ -24,6 +23,7 @@ body {
   background: #000;
   overflow: hidden;
   display: flex;
+  overflow: hidden;
   flex-wrap: wrap;
   place-content: center
 }
