@@ -25,7 +25,7 @@ body {
   overflow: hidden;
   display: flex;
   flex-wrap: wrap;
-  place-content: center;
+  place-content: center
 }
 
 html,
